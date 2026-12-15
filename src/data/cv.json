@@ -1,0 +1,116 @@
+{
+  "profile": {
+    "name": "Adrianna Sławińska",
+    "title": "Senior Software Developer / PhD",
+    "location": "Katowice, Polska",
+    "email": "slawinska.adrianna@gmail.com",
+    "phone": "+48 607 576 924",
+    "linkedin": "https://linkedin.com/in/adrianna-slawinska/",
+    "intro": "Tworzę aplikacje webowe i mobilne, łącząc doświadczenie developerskie z analitycznym podejściem i naukową dociekliwością.",
+    "about": "Mam ponad 5 lat doświadczenia w tworzeniu i rozwijaniu aplikacji webowych. Pracuję z React, Next.js, TypeScript, SQL i Pythonem. Łączę programowanie z analizą i wizualizacją danych oraz rozwiązaniami wykorzystującymi AI. Mam interdyscyplinarne wykształcenie obejmujące technologie webowe, nanotechnologię, biomateriały i nauki chemiczne.",
+    "interests": [
+      "Obrazy strukturalne roślin",
+      "Aktywność fizyczna",
+      "Podróże"
+    ]
+  },
+  "experience": [
+    {
+      "company": "HSBC",
+      "role": "Senior Digital Developer",
+      "location": "Kraków",
+      "period": "03.2024 — 09.2026",
+      "description": "Rozwój aplikacji i rozwiązań cyfrowych w międzynarodowym środowisku."
+    },
+    {
+      "company": "HSBC",
+      "role": "Digital Developer",
+      "location": "Kraków",
+      "period": "10.2021 — 03.2024",
+      "description": "Praca przy rozwoju produktów cyfrowych."
+    },
+    {
+      "company": "Instytut Katalizy i Fizykochemii Powierzchni PAN",
+      "role": "PhD Candidate",
+      "location": "Kraków",
+      "period": "10.2017 — 09.2022",
+      "description": "Praca badawcza w obszarze chemii i materiałów."
+    }
+  ],
+  "projects": [
+    {
+      "id": "financial-ai",
+      "title": "Aplikacje do analizy finansowej",
+      "category": "AI i dane",
+      "description": "Aplikacje do analizy finansowej z wykorzystaniem agentów AI.",
+      "tags": ["Python 3", "Pandas", "CI/CD", "GitHub"]
+    },
+    {
+      "id": "innovation-app",
+      "title": "Globalna aplikacja dla działu Innovation",
+      "category": "Aplikacje webowe",
+      "description": "Globalna aplikacja rozwijana dla działu Innovation.",
+      "tags": ["Next.js", "Keystone.js", "Prisma", "PostgreSQL", "React 18", "TypeScript"]
+    },
+    {
+      "id": "travel-app",
+      "title": "Aplikacja do planowania podróży",
+      "category": "Frontend",
+      "description": "Rezerwacja lotu, sprawdzanie pogody, wybór bagażu i przeliczanie walut.",
+      "tags": ["HTML5", "SCSS", "Bootstrap", "JavaScript", "OpenWeather API"]
+    },
+    {
+      "id": "activity-road",
+      "title": "Aplikacja aktywności dla opiekunów i dzieci",
+      "category": "Aplikacja mobilna",
+      "description": "Aplikacja mobilna zawierająca 3 aktywności dla dzieci i opiekunów: zadanie, ciekawostkę oraz eksperyment do wykonania w domu.",
+      "tags": ["React Native", "i18next", "Expo", "React Navigation", "RevenueCat", "Google Mobile Ads", "Android / iOS"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web development",
+      "items": ["React 18", "Next.js", "TypeScript", "Prisma", "SQL", "HTML5", "CSS3", "Firebase", "GitHub"]
+    },
+    {
+      "category": "Dane i AI",
+      "items": ["Python 3", "Pandas", "NumPy", "Agenci AI", "Wizualizacja danych", "D3"]
+    },
+    {
+      "category": "Aplikacje mobilne",
+      "items": ["React Native", "i18next", "Expo", "React Navigation", "RevenueCat", "Google Mobile Ads", "Android / iOS"]
+    },
+    {
+      "category": "Badania i nauka",
+      "items": ["pXRD", "IR", "SEM", "Planowanie eksperymentów", "Analiza danych", "Publikacje naukowe", "Farmakologia", "Kataliza", "Nanotechnologia", "Biomateriały", "Struktury krystalograficzne"]
+    }
+  ],
+  "mobile": {
+    "title": "Aplikacje mobilne w React Native",
+    "description": "Tworzę aplikacje mobilne w React Native, wykorzystując doświadczenie w budowaniu interfejsów i aplikacji webowych."
+  },
+  "education": [
+    {
+      "period": "2017 — 2022",
+      "title": "Doktorat (PhD)",
+      "place": "InterDokMed, Instytut Katalizy i Fizykochemii Powierzchni PAN",
+      "detail": "Rozprawa: „Peroksomolibdeniany jako nowe materiały farmakologiczne i katalityczne”."
+    },
+    {
+      "period": "2020 — 2021",
+      "title": "Frontend Developer z Angular",
+      "place": "Krakowska Akademia im. Andrzeja Frycza Modrzewskiego"
+    },
+    {
+      "period": "2014 — 2016",
+      "title": "Magister — zaawansowane materiały i nanotechnologia",
+      "place": "Uniwersytet Jagielloński, specjalizacja: biomateriały"
+    },
+    {
+      "period": "2011 — 2014",
+      "title": "Licencjat — zaawansowane materiały i nanotechnologia",
+      "place": "Uniwersytet Jagielloński"
+    }
+  ],
+  "languages": ["Polski — ojczysty", "Angielski — B2"]
+}
