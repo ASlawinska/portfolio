@@ -1,3 +1,5 @@
+import type { AnalyticsReading } from "./analytics"
+
 export type Measurement = {
   id: number
   label: string
@@ -22,6 +24,15 @@ export type Database = {
           value?: number
           created_at?: string
         }
+        Relationships: []
+      }
+      analytics_readings: {
+        Row: AnalyticsReading
+        Insert: Omit<AnalyticsReading, "id" | "created_at"> & {
+          id?: number
+          created_at?: string
+        }
+        Update: Partial<AnalyticsReading>
         Relationships: []
       }
     }
