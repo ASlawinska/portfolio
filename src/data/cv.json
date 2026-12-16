@@ -82,7 +82,7 @@
     },
     {
       "category": "Badania i nauka",
-      "items": ["pXRD", "IR", "SEM", "Planowanie eksperymentów", "Analiza danych", "Publikacje naukowe", "Farmakologia", "Kataliza", "Nanotechnologia", "Biomateriały", "Struktury krystalograficzne"]
+      "items": ["pXRD", "IR", "SEM", "Planowanie eksperymentów", "Analiza danych i ich wizualizacja", "Publikacje naukowe", "Farmakologia", "Kataliza", "Nanotechnologia", "Biomateriały", "Struktury krystalograficzne", "Python 3"]
     }
   ],
   "mobile": {
